@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "description": "Educational Python notes for a retrieval-based question-answering chatbot. Examples are plain text and are not executed by the app.",
+  "entries": [
+    {
+      "id": "python-intro-001",
+      "topic": "Python introduction",
+      "difficulty": "beginner",
+      "question": "What is Python and what is it used for?",
+      "answer": "Python is a general-purpose programming language known for readable syntax. It is used for automation, web development, data analysis, machine learning, and many other tasks.",
+      "example": "print('Hello, world!')",
+      "practice": "Write a program that prints your name and one goal you have for learning Python."
+    },
+    {
+      "id": "variables-types-001",
+      "topic": "Variables and data types",
+      "difficulty": "beginner",
+      "question": "How do variables and data types work in Python?",
+      "answer": "A variable is a name that refers to a value. Python determines a value's type at runtime; common built-in types include int, float, str, and bool.",
+      "example": "age = 20\nname = 'Asha'\nheight = 1.65\nis_student = True",
+      "practice": "Create one variable of type int, float, str, and bool, then print each value and its type.",
+      "aliases": [
+        "What are Python variables and types?",
+        "How do I store text, numbers, and true or false values?"
+      ]
+    },
+    {
+      "id": "operators-001",
+      "topic": "Operators",
+      "difficulty": "beginner",
+      "question": "What are common Python operators?",
+      "answer": "Arithmetic operators perform calculations, comparison operators compare values, and logical operators combine conditions. For example, + adds, == compares equality, and and combines truth values.",
+      "example": "total = 7 + 3\nis_adult = age >= 18 and is_student",
+      "practice": "Given two numbers, calculate their sum, product, and whether the first is greater than the second."
+    },
+    {
+      "id": "conditions-001",
+      "topic": "Conditions",
+      "difficulty": "beginner",
+      "question": "How do if, elif, and else work?",
+      "answer": "Conditional statements choose which block runs based on a Boolean condition. Python checks an if branch first, then any elif branches in order, and uses else when none matched.",
+      "example": "score = 82\nif score >= 90:\n    grade = 'A'\nelif score >= 75:\n    grade = 'B'\nelse:\n    grade = 'C or below'",
+      "practice": "Write a condition that labels a temperature as cold, mild, or hot."
+    },
+    {
+      "id": "loops-001",
+      "topic": "Loops",
+      "difficulty": "beginner",
+      "question": "What is the difference between for and while loops?",
+      "answer": "A for loop visits items in an iterable, such as a list or range. A while loop repeats as long as its condition is true; make sure the loop can eventually stop.",
+      "example": "for number in range(3):\n    print(number)\n\ncount = 0\nwhile count < 3:\n    count += 1",
+      "practice": "Use a for loop to add the numbers from 1 through 10."
+    },
+    {
+      "id": "functions-001",
+      "topic": "Functions",
+      "difficulty": "beginner",
+      "question": "How do I define a function and return a result?",
+      "answer": "Define a function with def, give it parameters if it needs input, and use return to send a result back to the caller. A function call runs its body.",
+      "example": "def add(left, right):\n    return left + right\n\nresult = add(2, 3)",
+      "practice": "Write a function that takes a name and returns a greeting.",
+      "aliases": [
+        "What does a Python function do?",
+        "How can I write reusable logic with parameters?",
+        "How do I make a reusable block of code?"
+      ]
+    },
+    {
+      "id": "collections-001",
+      "topic": "Lists, tuples, sets and dictionaries",
+      "difficulty": "beginner",
+      "question": "When should I use a list, tuple, set, or dictionary?",
+      "answer": "Use a list for an ordered collection that may change, a tuple for a fixed ordered group, a set for unique values and membership checks, and a dictionary for key-value lookup.",
+      "example": "scores = [90, 85]\npoint = (3, 4)\nunique_tags = {'python', 'data'}\nprofile = {'name': 'Asha', 'active': True}",
+      "practice": "Represent a student's name and three scores using a dictionary containing a list.",
+      "aliases": [
+        "When should I choose a list over a tuple?",
+        "How is a list different from a tuple?",
+        "Which Python collection should I use?"
+      ]
+    },
+    {
+      "id": "strings-001",
+      "topic": "Strings",
+      "difficulty": "beginner",
+      "question": "How do I format and slice strings in Python?",
+      "answer": "Strings are immutable sequences of text. Use f-strings to insert values into text and slicing to select part of a string using start, stop, and optional step indices.",
+      "example": "name = 'Mina'\nmessage = f'Hello, {name}!'\nfirst_three = message[:3]",
+      "practice": "Create a sentence with an f-string and print its first five characters."
+    },
+    {
+      "id": "files-001",
+      "topic": "File handling",
+      "difficulty": "intermediate",
+      "question": "What is the safe way to read and write a text file?",
+      "answer": "Use open with a with statement so the file is closed automatically. Specify an encoding such as UTF-8. Use mode 'r' to read and 'w' to replace file contents when writing.",
+      "example": "with open('notes.txt', 'r', encoding='utf-8') as file:\n    text = file.read()",
+      "practice": "Write text to a file with UTF-8 encoding, then read it back using a second with block."
+    },
+    {
+      "id": "exceptions-001",
+      "topic": "Exception handling",
+      "difficulty": "intermediate",
+      "question": "How does try and except handle errors?",
+      "answer": "Put code that may fail in try and handle expected exception types in except. Catching a specific exception makes failures clearer; finally can run cleanup code whether an error occurred or not.",
+      "example": "try:\n    value = int('12')\nexcept ValueError:\n    print('Enter a whole number.')",
+      "practice": "Convert user-provided text to an integer and handle invalid input without catching every exception."
+    },
+    {
+      "id": "oop-001",
+      "topic": "Object-oriented programming",
+      "difficulty": "intermediate",
+      "question": "What are classes, objects, attributes, and methods?",
+      "answer": "A class defines a kind of object. An object is an instance of that class; attributes store its data and methods define behavior. An instance method receives the instance as its first parameter, conventionally named self.",
+      "example": "class Counter:\n    def __init__(self):\n        self.value = 0\n\n    def increment(self):\n        self.value += 1",
+      "practice": "Create a Book class with title and author attributes and a method that returns a short description."
+    },
+    {
+      "id": "inheritance-001",
+      "topic": "Inheritance",
+      "difficulty": "intermediate",
+      "question": "What is inheritance in Python?",
+      "answer": "Inheritance lets a child class reuse or specialize behavior from a parent class. Use it when the relationship is genuinely an 'is a' relationship; composition can be simpler when one object merely uses another.",
+      "example": "class Animal:\n    def speak(self):\n        return 'sound'\n\nclass Dog(Animal):\n    def speak(self):\n        return 'bark'",
+      "practice": "Create a base Shape class and a Rectangle subclass with an area method."
+    },
+    {
+      "id": "modules-packages-001",
+      "topic": "Modules and packages",
+      "difficulty": "intermediate",
+      "question": "What is the difference between a Python module and a package?",
+      "answer": "A module is a Python file that can define reusable names. A package groups modules under a directory and import namespace. Third-party packages are commonly installed with pip into the active environment.",
+      "example": "from pathlib import Path\n\nproject_file = Path('README.md')",
+      "practice": "Move a reusable function into a separate .py file and import it from a small script."
+    },
+    {
+      "id": "numpy-001",
+      "topic": "NumPy",
+      "difficulty": "intermediate",
+      "question": "What is NumPy used for?",
+      "answer": "NumPy provides efficient n-dimensional arrays and vectorized numerical operations. It is useful for scientific and data work, but it is an optional library that must be installed separately.",
+      "example": "import numpy as np\nvalues = np.array([1, 2, 3])\ndoubled = values * 2",
+      "practice": "Create a NumPy array of measurements and calculate its mean."
+    },
+    {
+      "id": "pandas-001",
+      "topic": "Pandas",
+      "difficulty": "intermediate",
+      "question": "What are a DataFrame and Series in pandas?",
+      "answer": "Pandas Series is a labeled one-dimensional array. A DataFrame is a table with labeled rows and columns, useful for loading, cleaning, filtering, and summarizing tabular data.",
+      "example": "import pandas as pd\ndata = pd.DataFrame({'name': ['Asha', 'Mina'], 'score': [88, 93]})\naverage = data['score'].mean()",
+      "practice": "Create a DataFrame for three students and display the average score."
+    },
+    {
+      "id": "ml-basics-001",
+      "topic": "Basic machine learning",
+      "difficulty": "advanced",
+      "question": "What is the basic machine learning workflow?",
+      "answer": "A basic supervised learning workflow defines a target, splits labeled data into training and evaluation sets, fits a model on training data, and measures performance on held-out data. The evaluation data should not guide fitting.",
+      "example": "from sklearn.model_selection import train_test_split\n\nX_train, X_test, y_train, y_test = train_test_split(\n    features, labels, test_size=0.2, random_state=42\n)",
+      "practice": "Explain why evaluating a model on the same rows it learned from can give an overly optimistic result."
+    },
+    {
+      "id": "equality-identity-001",
+      "topic": "Operators",
+      "difficulty": "intermediate",
+      "question": "What is the difference between == and is in Python?",
+      "answer": "The == operator checks whether two objects have equal values. The is operator checks whether both names refer to the exact same object. Use == for ordinary value comparisons; use is mainly for identity checks such as value is None.",
+      "example": "first = [1, 2]\nsecond = [1, 2]\nprint(first == second)  # True: equal values\nprint(first is second)  # False: distinct list objects",
+      "aliases": [
+        "Does == compare value or identity?",
+        "When should I use is instead of ==?"
+      ],
+      "practice": "Create two separate lists with the same contents and compare them with == and is."
+    },
+    {
+      "id": "list-comprehension-001",
+      "topic": "Lists, tuples, sets and dictionaries",
+      "difficulty": "intermediate",
+      "question": "How do list comprehensions work in Python?",
+      "answer": "A list comprehension builds a new list by applying an expression to each item in an iterable, optionally filtering with an if condition. It is usually shorter and easier to read than an empty list with append inside a loop.",
+      "example": "numbers = [1, 2, 3, 4, 5]\neven_squares = [n ** 2 for n in numbers if n % 2 == 0]\nprint(even_squares)  # [4, 16]",
+      "aliases": [
+        "What is a list comprehension?",
+        "How can I filter and transform a list in one line?"
+      ],
+      "practice": "Use a list comprehension to extract words longer than 4 characters from a list of words."
+    },
+    {
+      "id": "dict-comprehension-001",
+      "topic": "Lists, tuples, sets and dictionaries",
+      "difficulty": "intermediate",
+      "question": "How do I create or invert a dictionary using a dictionary comprehension?",
+      "answer": "A dictionary comprehension uses curly braces with key: value pairs over an iterable. It is handy for transforming values or swapping keys and values when values are unique.",
+      "example": "prices = {'apple': 40, 'banana': 20}\ndiscounted = {item: cost * 0.9 for item, cost in prices.items()}",
+      "aliases": [
+        "What is a dictionary comprehension?",
+        "How do I transform dictionary values in Python?"
+      ],
+      "practice": "Build a dictionary mapping numbers 1 through 5 to their cubes."
+    },
+    {
+      "id": "lambda-001",
+      "topic": "Functions",
+      "difficulty": "intermediate",
+      "question": "What is a lambda function and when should I use it?",
+      "answer": "A lambda is a small, single-expression anonymous function. It is most useful as a short inline callback, such as the key argument in sorted(). For anything multi-step, prefer a regular def function.",
+      "example": "students = [('Asha', 88), ('Rohan', 95), ('Mina', 91)]\nby_score = sorted(students, key=lambda item: item[1], reverse=True)",
+      "aliases": [
+        "How do lambda functions work?",
+        "How do I sort a list of tuples by the second element?"
+      ],
+      "practice": "Sort a list of dictionaries by a 'marks' key using sorted() and a lambda."
+    },
+    {
+      "id": "args-kwargs-001",
+      "topic": "Functions",
+      "difficulty": "intermediate",
+      "question": "What do *args and **kwargs mean in Python functions?",
+      "answer": "*args collects extra positional arguments into a tuple, while **kwargs collects extra keyword arguments into a dictionary. They let a function accept a flexible number of inputs.",
+      "example": "def log_event(event, *tags, **details):\n    print(event, tags, details)\n\nlog_event('login', 'web', user='asha', success=True)",
+      "aliases": [
+        "How do variable length arguments work?",
+        "Difference between args and kwargs"
+      ],
+      "practice": "Write a function average(*numbers) that returns the mean of any number of arguments."
+    },
+    {
+      "id": "decorators-001",
+      "topic": "Functions",
+      "difficulty": "advanced",
+      "question": "What is a decorator in Python and how does @ syntax work?",
+      "answer": "A decorator is a function that wraps another function to add behavior before or after it runs without modifying its source code. Placing @decorator_name above a function definition is shorthand for passing that function to the decorator.",
+      "example": "def shout(func):\n    def wrapper(*args, **kwargs):\n        return func(*args, **kwargs).upper()\n    return wrapper\n\n@shout\ndef greet(name):\n    return f'hello {name}'",
+      "aliases": [
+        "How do Python decorators work?",
+        "What does @ do above a function?"
+      ],
+      "practice": "Write a simple decorator that prints the function name before calling it."
+    },
+    {
+      "id": "generators-001",
+      "topic": "Loops",
+      "difficulty": "advanced",
+      "question": "What is a generator and how does yield differ from return?",
+      "answer": "A generator produces values lazily one at a time using yield instead of building an entire list in memory. Each call to next() resumes from where yield paused, which saves memory on large sequences.",
+      "example": "def countdown(n):\n    while n > 0:\n        yield n\n        n -= 1\n\nfor step in countdown(3):\n    print(step)",
+      "aliases": [
+        "How does yield work in Python?",
+        "Difference between generator and list"
+      ],
+      "practice": "Write a generator function that yields even numbers up to a given limit."
+    },
+    {
+      "id": "strings-methods-001",
+      "topic": "Strings",
+      "difficulty": "beginner",
+      "question": "What are the most useful string methods for cleaning text?",
+      "answer": "strip() removes leading and trailing whitespace, lower() normalizes case, split() breaks text into a list of words, join() combines a list into one string, and replace() substitutes substrings.",
+      "example": "raw = '  Python, AI, ML  '\ntags = [t.strip().lower() for t in raw.split(',')]\nprint(' | '.join(tags))",
+      "aliases": [
+        "How do I split, strip, and join strings?",
+        "How to clean whitespace from a string"
+      ],
+      "practice": "Take a comma-separated string of names with extra spaces and produce a clean title-cased list."
+    },
+    {
+      "id": "files-json-csv-001",
+      "topic": "File handling",
+      "difficulty": "intermediate",
+      "question": "How do I read and write JSON files in Python?",
+      "answer": "Use the built-in json module with json.dump() to save Python dictionaries or lists to a file and json.load() to read them back. Always open the file with encoding='utf-8'.",
+      "example": "import json\n\nconfig = {'theme': 'light', 'retries': 3}\nwith open('config.json', 'w', encoding='utf-8') as f:\n    json.dump(config, f, indent=2)",
+      "aliases": [
+        "How to save a dictionary to JSON",
+        "How do I parse a JSON file in Python?"
+      ],
+      "practice": "Save a list of student records to a JSON file and load it back to print each name."
+    },
+    {
+      "id": "exceptions-custom-001",
+      "topic": "Exception handling",
+      "difficulty": "advanced",
+      "question": "How do I raise an exception or define a custom exception class?",
+      "answer": "Use raise to signal an error when an input or state is invalid. For domain-specific errors, subclass Exception to make error handling clearer for callers.",
+      "example": "class InvalidScoreError(ValueError):\n    pass\n\ndef set_score(score):\n    if not 0 <= score <= 100:\n        raise InvalidScoreError('Score must be between 0 and 100.')",
+      "aliases": [
+        "How to raise ValueError in Python",
+        "How do I create custom exceptions?"
+      ],
+      "practice": "Write a function withdraw(balance, amount) that raises ValueError if amount exceeds balance."
+    },
+    {
+      "id": "inheritance-super-001",
+      "topic": "Inheritance",
+      "difficulty": "intermediate",
+      "question": "How does super() work in Python inheritance?",
+      "answer": "super() calls a method on the parent class, most commonly inside __init__ so the child class inherits the parent's initialization logic before adding its own attributes.",
+      "example": "class Person:\n    def __init__(self, name):\n        self.name = name\n\nclass Student(Person):\n    def __init__(self, name, roll_no):\n        super().__init__(name)\n        self.roll_no = roll_no",
+      "aliases": [
+        "Why do we use super() in __init__?",
+        "How to call parent class constructor in Python"
+      ],
+      "practice": "Create an Employee base class and a Developer subclass that adds a programming_language attribute via super()."
+    },
+    {
+      "id": "venv-pip-001",
+      "topic": "Modules and packages",
+      "difficulty": "beginner",
+      "question": "Why should each Python project use a virtual environment?",
+      "answer": "A virtual environment (venv) isolates a project's installed packages and versions from the global Python installation and other projects, preventing dependency conflicts.",
+      "example": "# Create and activate on Windows PowerShell\npython -m venv .venv\n.\\.venv\\Scripts\\Activate.ps1\npip install -r requirements.txt",
+      "aliases": [
+        "How do I create a venv on Windows?",
+        "What is requirements.txt used for?"
+      ],
+      "practice": "Create a virtual environment in a test folder and check where python points using where.exe python."
+    },
+    {
+      "id": "numpy-broadcasting-001",
+      "topic": "NumPy",
+      "difficulty": "advanced",
+      "question": "What is broadcasting and boolean indexing in NumPy?",
+      "answer": "Broadcasting lets NumPy apply arithmetic between arrays of different compatible shapes without writing Python loops. Boolean indexing filters array elements matching a condition.",
+      "example": "import numpy as np\nscores = np.array([45, 78, 92, 61])\nadjusted = scores + 5\npassed = adjusted[adjusted >= 70]",
+      "aliases": [
+        "How do I filter a NumPy array by condition?",
+        "What is NumPy broadcasting?"
+      ],
+      "practice": "Normalize a 1D NumPy array by subtracting its mean and dividing by its standard deviation."
+    },
+    {
+      "id": "pandas-groupby-001",
+      "topic": "Pandas",
+      "difficulty": "intermediate",
+      "question": "How do I filter rows and use groupby in pandas?",
+      "answer": "Filter rows using boolean conditions inside df[...], and use groupby() to split rows by a category and compute summary statistics like mean, sum, or count.",
+      "example": "import pandas as pd\ndf = pd.DataFrame({'dept': ['CSE', 'CSE', 'ECE'], 'gpa': [8.4, 9.1, 8.7]})\ncse_only = df[df['dept'] == 'CSE']\navg_by_dept = df.groupby('dept')['gpa'].mean()",
+      "aliases": [
+        "How to group and aggregate in pandas",
+        "How do I filter a DataFrame?"
+      ],
+      "practice": "Given a sales DataFrame with 'category' and 'amount', find total sales per category."
+    },
+    {
+      "id": "ml-overfitting-001",
+      "topic": "Basic machine learning",
+      "difficulty": "advanced",
+      "question": "What is overfitting and how do you detect it?",
+      "answer": "Overfitting happens when a model memorizes noise or quirks in the training data instead of learning general patterns. You detect it when training accuracy is very high but validation or test accuracy is noticeably lower.",
+      "example": "# Compare train vs test score to spot overfitting\ntrain_acc = model.score(X_train, y_train)\ntest_acc = model.score(X_test, y_test)",
+      "aliases": [
+        "Difference between overfitting and underfitting",
+        "Why is training accuracy higher than test accuracy?"
+      ],
+      "practice": "Describe two ways to reduce overfitting, such as gathering more data or simplifying the model."
+    },
+    {
+      "id": "ml-tfidf-001",
+      "topic": "Basic machine learning",
+      "difficulty": "intermediate",
+      "question": "How do TF-IDF and cosine similarity work for text matching?",
+      "answer": "TF-IDF converts text into weighted word vectors that emphasize terms frequent in one document but rare across the whole corpus. Cosine similarity then measures the angle between two vectors from 0 to 1, ignoring document length.",
+      "example": "from sklearn.feature_extraction.text import TfidfVectorizer\nfrom sklearn.metrics.pairwise import cosine_similarity\n\nvec = TfidfVectorizer()\nmatrix = vec.fit_transform(['python lists', 'python tuples'])\nscore = cosine_similarity(matrix[0:1], matrix[1:2])[0][0]",
+      "aliases": [
+        "What is TF-IDF?",
+        "How does cosine similarity compare two sentences?"
+      ],
+      "practice": "Compute TF-IDF cosine similarity between two short sentences using scikit-learn."
+    },
+    {
+      "id": "operators-bitwise-membership-001",
+      "topic": "Operators",
+      "difficulty": "beginner",
+      "question": "What are membership and bitwise operators in Python?",
+      "answer": "Membership operators (`in`, `not in`) check whether a value exists inside a sequence or collection. Bitwise operators (`&`, `|`, `^`, `~`, `<<`, `>>`) operate directly on the binary bits of integers.",
+      "example": "fruits = ['apple', 'banana', 'cherry']\nprint('banana' in fruits)  # True\n\na, b = 6, 3  # 110 and 011 in binary\nprint(a & b, a | b, a ^ b)  # 2, 7, 5",
+      "aliases": [
+        "How do in and not in work?",
+        "What do &, |, ^, <<, and >> do in Python?"
+      ],
+      "practice": "Check if a keyword is in a list of tags using `in`, and test `6 & 3` and `6 | 3`."
+    },
+    {
+      "id": "functions-recursion-001",
+      "topic": "Functions",
+      "difficulty": "intermediate",
+      "question": "What is recursion in Python and why is a base case required?",
+      "answer": "Recursion is when a function calls itself to solve a smaller version of the same problem. Every recursive function needs a base case that stops the calls; without it, Python hits a RecursionError.",
+      "example": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(5))  # 120",
+      "aliases": [
+        "How does a recursive function work?",
+        "What happens if a recursive function has no base case?"
+      ],
+      "practice": "Write a recursive function to compute the sum of numbers from 1 to n."
+    },
+    {
+      "id": "inheritance-types-polymorphism-001",
+      "topic": "Inheritance",
+      "difficulty": "intermediate",
+      "question": "What are single, multilevel, and multiple inheritance, and what is polymorphism?",
+      "answer": "Single inheritance has one parent and one child class. Multilevel inheritance chains classes (Grandparent -> Parent -> Child). Multiple inheritance lets a child inherit from more than one parent. Polymorphism allows different classes to share the same method name with different behavior.",
+      "example": "class A:\n    def speak(self): return 'A'\n\nclass B(A):  # Single inheritance\n    def speak(self): return 'B'  # Polymorphism (method overriding)",
+      "aliases": [
+        "Difference between single, multilevel, and multiple inheritance",
+        "What is polymorphism in Python OOP?"
+      ],
+      "practice": "Create two classes Bird and Airplane that both implement a move() method, and call move() in a loop."
+    },
+    {
+      "id": "numpy-random-001",
+      "topic": "NumPy",
+      "difficulty": "intermediate",
+      "question": "How do you generate uniform, normal, and binomial samples in NumPy?",
+      "answer": "NumPy's `np.random` module generates synthetic data from standard probability distributions: `uniform(low, high, size)` for equal-probability ranges, `normal(loc, scale, size)` for bell-curve data, and `binomial(n, p, size)` for trial counts.",
+      "example": "import numpy as np\nu = np.random.uniform(1, 10, 3)\nn = np.random.normal(0, 1, 3)\nb = np.random.binomial(n=10, p=0.5, size=5)",
+      "aliases": [
+        "How to generate random numbers with normal or binomial distribution in NumPy",
+        "What does np.random.uniform do?"
+      ],
+      "practice": "Generate 100 samples from a normal distribution with mean 50 and standard deviation 5."
+    },
+    {
+      "id": "pandas-cleaning-001",
+      "topic": "Pandas",
+      "difficulty": "intermediate",
+      "question": "How do you inspect a DataFrame and handle missing values or duplicates in pandas?",
+      "answer": "Use `head()`, `tail()`, `info()`, `describe()`, `shape`, and `columns` to inspect a dataset. Use `isnull().sum()` to count missing values, `dropna()` or `ffill()`/`bfill()` (or `fillna(mean)`) to handle them, and `drop_duplicates()` to remove duplicate rows.",
+      "example": "missing = df.isnull().sum()\nclean_df = df.dropna().drop_duplicates()\nfilled_df = df.ffill()",
+      "aliases": [
+        "How to check null values and drop duplicates in pandas",
+        "Difference between dropna, ffill, and bfill in pandas"
+      ],
+      "practice": "Load a small DataFrame with a missing value and a duplicate row, then clean it using dropna() and drop_duplicates()."
+    },
+    {
+      "id": "debugging-001",
+      "topic": "Debugging",
+      "difficulty": "intermediate",
+      "question": "How do I debug Python code effectively?",
+      "answer": "Start by reading the traceback from bottom to top to see the error type and exact line number. Use targeted print() checks, VS Code breakpoints, or Python's built-in breakpoint() / pdb to inspect variable values step by step.",
+      "example": "def average(nums):\n    print('DEBUG nums:', nums)  # inspect input\n    return sum(nums) / len(nums)",
+      "aliases": [
+        "How do I find bugs in Python?",
+        "How to read a Python traceback and use pdb"
+      ],
+      "practice": "Add a print() or VS Code breakpoint inside a loop to watch a variable change on each iteration."
+    },
+    {
+      "id": "common-errors-001",
+      "topic": "Exception handling",
+      "difficulty": "beginner",
+      "question": "What do common Python errors like NameError, TypeError, IndexError, and KeyError mean?",
+      "answer": "NameError means a variable name is not defined yet. TypeError means an operation was applied to an incompatible type (like adding int and str). IndexError means a list index is out of range, and KeyError means a dictionary key does not exist.",
+      "example": "scores = {'Asha': 90}\n# scores['Raj'] -> KeyError\nprint(scores.get('Raj', 0))  # safe lookup",
+      "aliases": [
+        "Difference between TypeError, NameError, IndexError, and KeyError",
+        "Why do I get KeyError or IndexError in Python?"
+      ],
+      "practice": "Trigger a KeyError on a dictionary and fix it using .get()."
+    },
+    {
+      "id": "apis-requests-001",
+      "topic": "APIs and libraries",
+      "difficulty": "advanced",
+      "question": "How do you call a web API and parse JSON in Python?",
+      "answer": "Use the requests library (or built-in urllib.request) to send an HTTP GET request, check status_code == 200 (or raise_for_status()), and call response.json() to turn the JSON payload into Python dictionaries and lists.",
+      "example": "import requests\n\nresp = requests.get('https://api.github.com', timeout=5)\nresp.raise_for_status()\ndata = resp.json()",
+      "aliases": [
+        "How to fetch data from a REST API in Python",
+        "How does requests.get and response.json work?"
+      ],
+      "practice": "Write a function that safely checks response.status_code before reading response.json()."
+    }
+  ]
+}
